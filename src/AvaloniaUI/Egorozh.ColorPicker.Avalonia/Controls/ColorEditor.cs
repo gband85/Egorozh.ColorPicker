@@ -2,7 +2,7 @@
 
 namespace Egorozh.ColorPicker;
 
-public class ColorEditor : TemplatedControl, IStyleable, IColorClient
+public class ColorEditor : TemplatedControl, IColorClient
 {
     #region Private Fields
 
@@ -26,9 +26,9 @@ public class ColorEditor : TemplatedControl, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorEditor);
+    protected override Type StyleKeyOverride => typeof(ColorEditor);
 
     #endregion
 

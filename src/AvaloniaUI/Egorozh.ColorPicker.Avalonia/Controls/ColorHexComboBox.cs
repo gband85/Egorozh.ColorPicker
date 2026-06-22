@@ -3,7 +3,7 @@ using TextCopy;
 
 namespace Egorozh.ColorPicker;
 
-public class ColorHexComboBox : ComboBox, IStyleable, IColorClient
+public class ColorHexComboBox : ComboBox, IColorClient
 {
     #region Private Fields
 
@@ -11,9 +11,9 @@ public class ColorHexComboBox : ComboBox, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorHexComboBox);
+    protected override Type StyleKeyOverride => typeof(ColorHexComboBox);
 
     #endregion
 

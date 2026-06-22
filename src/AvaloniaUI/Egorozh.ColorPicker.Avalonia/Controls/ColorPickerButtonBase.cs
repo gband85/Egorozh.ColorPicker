@@ -2,11 +2,11 @@
 
 namespace Egorozh.ColorPicker;
 
-public class ColorPickerButtonBase : ContentControl, IStyleable
+public class ColorPickerButtonBase : ContentControl
 {
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorPickerButtonBase);
+    protected override Type StyleKeyOverride => typeof(ColorPickerButtonBase);
 
     #endregion
 

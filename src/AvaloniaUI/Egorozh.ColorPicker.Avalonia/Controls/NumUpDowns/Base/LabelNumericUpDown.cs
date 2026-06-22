@@ -2,7 +2,7 @@
 
 namespace Egorozh.ColorPicker;
 
-public class LabelNumericUpDown : NumericUpDown, IStyleable, IColorClient
+public class LabelNumericUpDown : NumericUpDown, IColorClient
 {
     #region Protected Properties
 
@@ -10,9 +10,9 @@ public class LabelNumericUpDown : NumericUpDown, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(LabelNumericUpDown);
+    protected override Type StyleKeyOverride => typeof(LabelNumericUpDown);
 
     #endregion
 

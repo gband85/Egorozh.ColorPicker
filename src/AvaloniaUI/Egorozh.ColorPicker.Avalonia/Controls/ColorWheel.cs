@@ -4,7 +4,7 @@ using Point = Avalonia.Point;
 
 namespace Egorozh.ColorPicker;
 
-public class ColorWheel : TemplatedControl, IStyleable, IColorClient
+public class ColorWheel : TemplatedControl, IColorClient
 {
     #region Private Methods
 
@@ -15,9 +15,9 @@ public class ColorWheel : TemplatedControl, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorWheel);
+    protected override Type StyleKeyOverride => typeof(ColorWheel);
 
     #endregion
 

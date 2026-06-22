@@ -3,7 +3,7 @@ using Color = System.Drawing.Color;
 
 namespace Egorozh.ColorPicker;
 
-public abstract class ColorSlider : Slider, IStyleable, IColorClient
+public abstract class ColorSlider : Slider, IColorClient
 {
     #region Protected Properties
 
@@ -13,9 +13,9 @@ public abstract class ColorSlider : Slider, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorSlider);
+    protected override Type StyleKeyOverride => typeof(ColorSlider);
 
     #endregion
 

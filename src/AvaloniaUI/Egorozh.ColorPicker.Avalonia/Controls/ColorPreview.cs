@@ -3,7 +3,7 @@ using Color = System.Drawing.Color;
 
 namespace Egorozh.ColorPicker;
 
-public class ColorPreview : TemplatedControl, IStyleable, IColorClient
+public class ColorPreview : TemplatedControl, IColorClient
 {
     #region Private Fields
 
@@ -32,9 +32,9 @@ public class ColorPreview : TemplatedControl, IStyleable, IColorClient
 
     #endregion
 
-    #region IStyleable
+    #region StyleKeyOverride
 
-    Type IStyleable.StyleKey => typeof(ColorPreview);
+    protected override Type StyleKeyOverride => typeof(ColorPreview);
 
     #endregion
 
