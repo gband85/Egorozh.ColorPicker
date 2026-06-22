@@ -38,7 +38,7 @@
                     <MenuItem.Icon>
                         <ContentControl ContentTemplate="{Binding $parent[local:ColorPalette].LoadPaletteIconTemplate}">
                             <ContentControl.Content>
-                                <DataObject />
+                                <DataTransfer />
                             </ContentControl.Content>
                         </ContentControl>
                     </MenuItem.Icon>
@@ -48,7 +48,7 @@
                     <MenuItem.Icon>
                         <ContentControl ContentTemplate="{Binding $parent[local:ColorPalette].SavePaletteIconTemplate}">
                             <ContentControl.Content>
-                                <DataObject />
+                                <DataTransfer />
                             </ContentControl.Content>
                         </ContentControl>
                     </MenuItem.Icon>
