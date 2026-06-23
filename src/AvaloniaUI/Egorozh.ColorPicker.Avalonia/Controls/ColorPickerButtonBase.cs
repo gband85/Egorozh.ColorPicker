@@ -52,7 +52,7 @@ public class ColorPickerButtonBase : ContentControl
     {
         base.OnApplyTemplate(e);
 
-        Owner = this.GetVisualRoot() as Window;
+        Owner = TopLevel.GetTopLevel(this) as Window;
 
         PointerPressed += ColorPickerButton_PointerPressed;
     }
