@@ -3,7 +3,9 @@ using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
 using Avalonia.Media;
-using MessageBox.Avalonia.Enums;
+using IconEnum = MsBox.Avalonia.Enums.Icon;
+using ButtonEnum = MsBox.Avalonia.Enums.ButtonEnum;
+using MsBox.Avalonia;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -126,11 +128,11 @@ namespace Egorozh.ColorPicker.Dialog
 
                 catch (Exception ex)
                 {
-                    var messageBoxStandardWindow = MessageBox.Avalonia.MessageBoxManager
-                        .GetMessageBoxStandardWindow("Load Palette",
+                    var messageBoxStandardWindow = MessageBoxManager
+                        .GetMessageBoxStandard("Load Palette",
                             $"Sorry, unable to open palette. {ex.GetBaseException().Message}",
-                            ButtonEnum.Ok, MessageBox.Avalonia.Enums.Icon.Error);
-                    messageBoxStandardWindow.Show();
+                            ButtonEnum.Ok, IconEnum.Error);
+                    messageBoxStandardWindow.ShowWindowAsync();
                 }
             }
 
@@ -163,20 +165,20 @@ namespace Egorozh.ColorPicker.Dialog
                     }
                     catch (Exception ex)
                     {
-                        var messageBoxStandardWindow = MessageBox.Avalonia.MessageBoxManager
-                            .GetMessageBoxStandardWindow("Save Palette",
+                        var messageBoxStandardWindow = MessageBoxManager
+                            .GetMessageBoxStandard("Save Palette",
                                 $"Sorry, unable to save palette. {ex.GetBaseException().Message}",
-                                ButtonEnum.Ok, MessageBox.Avalonia.Enums.Icon.Error);
-                        messageBoxStandardWindow.Show();
+                                ButtonEnum.Ok, IconEnum.Error);
+                        await messageBoxStandardWindow.ShowWindowAsync();
                     }
                 }
                 else
                 {
-                    var messageBoxStandardWindow = MessageBox.Avalonia.MessageBoxManager
-                        .GetMessageBoxStandardWindow("Save Palette",
+                    var messageBoxStandardWindow = MessageBoxManager
+                        .GetMessageBoxStandard("Save Palette",
                             "Sorry, unable to save palette, the file format is not supported or is not recognized.",
-                            ButtonEnum.Ok, MessageBox.Avalonia.Enums.Icon.Warning);
-                    messageBoxStandardWindow.Show();
+                            ButtonEnum.Ok, IconEnum.Warning);
+                    await messageBoxStandardWindow.ShowWindowAsync();
                 }
             }
         }
